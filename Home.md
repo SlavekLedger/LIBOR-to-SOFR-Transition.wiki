@@ -24,12 +24,12 @@ Simulations Volatility Based et...Features:  Calls, Sinking Funds, Amortization 
 * U.S. Government agency and sponsored agency obligations 
 * Securities issued by states and political sub divisions in the U.S. 
 * Mortgage-backed securities (MBS)	
-** Residential pass-through securities	
-*** Guaranteed by GNMA (Held-to-Maturity 
-*** Issued by FNMA and FHLMC (Held-to-Maturity - Amortized Cost)	0
-** Other pass-through securities
-** Other residential mortgage-backed securities (include CMOs, REMICs, and stripped MBS)	
-*** Issued or guaranteed by U.S. Government agencies or sponsored agencies 
+* Residential pass-through securities	
+* Guaranteed by GNMA 
+* Issued by FNMA and FHLMC (Held-to-Maturity - Amortized Cost)	0
+* Other pass-through securities
+* Other residential mortgage-backed securities (include CMOs, REMICs, and stripped MBS)	
+* Issued or guaranteed by U.S. Government agencies or sponsored agencies 
 * Collateralized by MBS issued or guaranteed by U.S. Government agencies or sponsored agencies 
 * All other residential mortgage-backed securities 
 * Commercial MBS:	
